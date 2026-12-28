@@ -1,0 +1,80 @@
+{
+  "trips": [
+    {
+      "id": "demo-reservation",
+      "trip": {
+        "id": "demo-reservation",
+        "tripContent": {
+          "outwardJourneys": [
+            {
+              "detail": {
+                "journeySummary": {
+                  "originLabel": {
+                    "label": "Gare A"
+                  },
+                  "destinationLabel": {
+                    "label": "Gare B"
+                  },
+                  "departureDate": "2027-01-15T10:00:00",
+                  "arrivalDate": "2027-01-15T12:00:00",
+                  "transportersList": [
+                    {
+                      "description": "TRAIN DEMO",
+                      "number": "0000"
+                    }
+                  ]
+                },
+                "references": [
+                  "DEMO00"
+                ],
+                "ticketing": [
+                  {
+                    "origin": "Gare A",
+                    "destination": "Gare B",
+                    "departureDate": "2027-01-15T10:00:00",
+                    "travelerIdentity": {
+                      "fullName": "VOYAGEUR FICTIF"
+                    },
+                    "ticketTransporterInformation": {
+                      "description": "TRAIN DEMO"
+                    },
+                    "placementLabel": "Voiture 1 – Place 1",
+                    "barcode": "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"
+                  }
+                ]
+              }
+            }
+          ],
+          "inwardJourneys": [
+            {
+              "detail": {
+                "journeySummary": {
+                  "originLabel": {
+                    "label": "Gare B"
+                  },
+                  "destinationLabel": {
+                    "label": "Gare A"
+                  },
+                  "departureDate": "2027-01-20T10:00:00",
+                  "arrivalDate": "2027-01-20T12:00:00",
+                  "transportersList": [
+                    {
+                      "description": "TRAIN DEMO",
+                      "number": "0000"
+                    }
+                  ]
+                },
+                "references": [
+                  "DEMO00"
+                ],
+                "ticketing": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "passedTrips": [],
+  "preReservedTrips": []
+}
